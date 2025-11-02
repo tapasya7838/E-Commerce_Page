@@ -1,0 +1,22 @@
+[
+  {
+    "ContainingType": "shopping_cart_backend.Controllers.ShopController",
+    "Method": "GetAllProducts",
+    "RelativePath": "api/Shop/ProductList",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "backend.Model.Response",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

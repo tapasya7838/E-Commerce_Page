@@ -1,0 +1,24 @@
+.product-page {
+  padding: 8px 0 40px;
+  min-height: calc(100vh - 200px);
+}
+
+.product-page h1 {
+  text-align: left;
+  font-size: 28px;
+  margin: 0 0 18px 0;
+  text-align: center;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 24px;
+}
+
+.page-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(20,30,40,0.06);
+}
